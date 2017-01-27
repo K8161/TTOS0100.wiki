@@ -1,23 +1,19 @@
-# Profiili X
+# Sidosryhmä1/opiskelijat
 
-Keksi näitä lisää!
-
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
+##Opiskelijaprofiili1
 
 
-### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+![](http://tethysengineering.com/images/Pictures/Engineering_student_with_tablet.jpg)
 
-### Välineet ja vehkeet:
+  * Leevi
+  * Who on 29 vuotias insinööriopiskelija. 
+  * Opiskelee neljättä vuotta ohjelmistotekniikkaa JAMKissa ja tekee samalla oman alan töitä pienessä, mutta kasvavassa yrityksessä. Leevi on ollut koko opiskeluidensa ajan ahkera ja motivoitunut oppimaan sekä valmistumaan ajoissa.
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+  * Arvo: Ahkerat, tunnolliset
+
+
+
+### Laitteet ja tietotaito:
+
+Harrastanut tietokoneiden kanssa käytännössä koko ikänsä, joten osaa käyttää monenlaisia ohjelmia ja oppii uusia nopeasti. Kotoa löytyy useampi tehokas tietokone.
