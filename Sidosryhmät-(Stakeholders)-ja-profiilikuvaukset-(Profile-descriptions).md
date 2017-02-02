@@ -9,7 +9,7 @@
   * Leevi
   * Opiskelee neljättä vuotta ohjelmistotekniikkaa JAMKissa ja tekee samalla oman alan töitä pienessä, mutta kasvavassa yrityksessä. Leevi on ollut koko opiskeluidensa ajan ahkera ja motivoitunut oppimaan sekä valmistumaan ajoissa.
 
-  * Arvo: Ahkerat, tunnolliset
+  * Arvot/Luonteenpiirteet: Ahkera, tunnollinen
 
 
 
@@ -27,10 +27,66 @@ Harrastanut tietokoneiden kanssa käytännössä koko ikänsä, joten osaa käyt
   * Terhi
   * Terhi on 26 vuotias sairaanhoitajaopiskelija JAMKissa ja asuu yksin Kuokkalassa. Terhi haki muutama vuosi sitten koulutukseen TE-toimiston ja lähipiirin painostamana, vaikka oikeasti haluaisi vain olla tekemättä mitään. Opinnot ovat edistyneet melkoisen hitaasti, eikä Terhin elämäntyylissä paljoa stressata deadlineista.
 
-  * Arvo: Ahkerat, tunnolliset
+  * Arvot/Luonteenpiirteet: Mukavuudenhaluinen
 
 
 
 ### Laitteet ja tietotaito:
 
-Harrastanut tietokoneiden kanssa käytännössä koko ikänsä, joten osaa käyttää monenlaisia ohjelmia ja oppii uusia nopeasti. Kotoa löytyy useampi tehokas tietokone.
+Osaa käyttää tietokoneita jonkin verran. Ei pidä ohjeiden lukemisesta ja turhautuu, mikäli kaikki ei onnistu ensimmäisellä yrityksellä.
+
+
+# Sidosryhmä 2, oppilaitoksen henkilökunta
+
+##Henkilökuntaprofiili 1
+
+
+
+![](http://www.northwesternflipside.com/wp-content/uploads/2015/04/7-teacher.jpg)
+
+  * Sirkka
+  * On toiminut opettajana jo vuosikymmeniä ja kokee ylpeyttä tästä. Haluaa hoitaa työt omalla tavallaan ja taistelee aktiivisesti nykyajan tuomia helpotuksia vastaan. Ei pidä avun pyytämisestä, vaan tekee ennemmin itse väärin kuin oikein muiden avulla.
+
+  * Arvot/Luonteenpiirteet: Itsepäinen, ylpeä
+
+
+
+### Laitteet ja tietotaito:
+
+Tietokonetta opetteli käyttämään vasta pakon edessä, eikä peruskäyttöä hankalammat asiat luonnistu.
+
+
+##Henkilökuntaprofiili 2
+
+
+
+![](http://previews.123rf.com/images/auremar/auremar1203/auremar120300067/12500468-Smart-man-looking-indifferent-Stock-Photo.jpg)
+
+  * Mauri
+  * Pitää opettamisesta yleisesti, mutta ei jaksa kiinnostua oppilaistaan yksilötasolla. Hoitaa sovitut asiat, mutta ei jaksa paneutua oppilaiden ongelmiin kouluasioiden kanssa.
+
+  * Arvot/Luonteenpiirteet: Itsekeskeinen
+
+
+
+### Laitteet ja tietotaito:
+
+Omistaa paljon erilaisia laitteita ja on innokas opettelemaan uusia asioita.
+
+
+##Henkilökuntaprofiili 2
+
+
+
+![](http://previews.123rf.com/images/auremar/auremar1203/auremar120300067/12500468-Smart-man-looking-indifferent-Stock-Photo.jpg)
+
+  * Liisa
+  * Pyörittänyt omaa yritystä n. 10 vuotta, erittäin kunnianhimoinen ja panostaa paljon kaikkeen mitä tekee. 
+
+  * Arvot/Luonteenpiirteet: Itsekeskeinen
+
+
+
+### Laitteet ja tietotaito:
+
+Omistaa paljon erilaisia laitteita ja on innokas opettelemaan uusia asioita.
