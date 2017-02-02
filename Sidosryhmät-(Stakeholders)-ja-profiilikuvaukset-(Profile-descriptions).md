@@ -97,7 +97,7 @@ Käyttää työssään päivittäin paljon tietokoneita ja erilaisia laitteita j
 
 
 
-![](http://blogs.lawyers.com/wp-content/uploads/2012/03/alcoholic-300.jpg)
+![](https://thumbs.dreamstime.com/x/alcoholic-business-man-drinking-whiskey-sitting-drunk-office-computer-young-holding-glass-alcohol-looking-depressed-44074122.jpg)
 
   * Teppo
   * Alkoholismin rajoilla keikkuva työntekijä, jolle vasten tahtoaan nakitetaan työharjoittelijat ja näiden opastaminen. Ei ole oikein kiinnostunut mistään ja sähköpostiakin tulee vilkaistua kerran kuussa, jos jaksaa.
