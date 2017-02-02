@@ -73,20 +73,58 @@ Tietokonetta opetteli käyttämään vasta pakon edessä, eikä peruskäyttöä 
 
 Omistaa paljon erilaisia laitteita ja on innokas opettelemaan uusia asioita.
 
+# Sidosryhmä 3, tilaaja
 
-##Henkilökuntaprofiili 2
+##Tilaajaprofiili1
 
 
 
-![](http://previews.123rf.com/images/auremar/auremar1203/auremar120300067/12500468-Smart-man-looking-indifferent-Stock-Photo.jpg)
+![](http://media.istockphoto.com/photos/businesswoman-portrait-picture-id501368096?k=6&m=501368096&s=170667a&w=0&h=LPeRHjmmRkAxfmn5JwIUqCalcvgo-Xda8HAYJCf6ZKI=)
 
   * Liisa
-  * Pyörittänyt omaa yritystä n. 10 vuotta, erittäin kunnianhimoinen ja panostaa paljon kaikkeen mitä tekee. 
+  * Pyörittänyt omaa yritystä n. 10 vuotta, erittäin kunnianhimoinen ja panostaa paljon kaikkeen mitä tekee. Jos ei osaa jotain, opettelee sen vaikka väkisin.
 
-  * Arvot/Luonteenpiirteet: Itsekeskeinen
+  * Arvot/Luonteenpiirteet: Kunnianhimoinen, ahkera
 
 
 
 ### Laitteet ja tietotaito:
 
-Omistaa paljon erilaisia laitteita ja on innokas opettelemaan uusia asioita.
+Käyttää työssään päivittäin paljon tietokoneita ja erilaisia laitteita ja järjestelmiä
+
+
+##Tilaajaprofiili2
+
+
+
+![](http://blogs.lawyers.com/wp-content/uploads/2012/03/alcoholic-300.jpg)
+
+  * Teppo
+  * Alkoholismin rajoilla keikkuva työntekijä, jolle vasten tahtoaan nakitetaan työharjoittelijat ja näiden opastaminen. Ei ole oikein kiinnostunut mistään ja sähköpostiakin tulee vilkaistua kerran kuussa, jos jaksaa.
+
+  * Arvot/Luonteenpiirteet: Laiska
+
+
+
+### Laitteet ja tietotaito:
+
+Osaa käyttää tietokoneita ja laitteita jonkin verran, mutta yleensä ei jaksa jos järjestelmä vaatii vaivannäköä.
+
+# Sidosryhmä 4, Uhka
+
+##Tunkeutujaprofiili1
+
+
+
+![](http://cdn.computerhope.com/hacker.jpg)
+
+  * Simo
+  * Simo on pitkäaikaistyötön, joka on käyttänyt aikansa jo esiteinistä asti tietokoneilla oleiluun ja samalla opetellut hyötymään muiden varomattomuudesta. Simo on kuullut uudesta opinnäytetyön arviointipalvelusta ja haluaisi kokeilla, saako hän huijattua järjestelmän avulla itselleen tutkinnon istumatta päivääkään koulussa.
+
+  * Arvot/Luonteenpiirteet: Itsekäs, älykäs
+
+
+
+### Laitteet ja tietotaito:
+
+Erittäin laaja tietämys tietokoneista, erilaisista järjestelmistä ja niiden haavoittuvuuksista.
