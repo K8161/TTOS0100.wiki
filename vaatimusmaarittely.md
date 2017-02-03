@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-
+Tarkoituksena on työstää palvelu, jonka avulla korkeakoulujen opinnäytetöiden arviointiprosessi olisi helpompi kaikille osapuolille.
 
 ### Palvelukuvaus
 
@@ -27,10 +27,11 @@
 
 ### Vaatimusmäärittelytyön tilaaja
 
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Jarko Miettinen
 
 ## Asiakastarina
 
