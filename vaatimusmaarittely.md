@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/K8161/TTOS0100/wiki/Sidosryhmat-(Stakeholders)-ja-profiilikuvaukset-(Profile-descriptions))
 * [Sidosryhmäkuva](https://github.com/K8161/TTOS0100/wiki/Sidosryhmakuva-(Stakeholder-map))
 * [Asiakaspolku](https://github.com/K8161/TTOS0100/wiki/Asiakaspolku-(Customer-journey-map))
-* [Yleinen käyttötapaus]()
+* [Käyttäjätapaukset](https://github.com/K8161/TTOS0100/wiki/Kayttajatapaukset-(Use-Cases))
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
