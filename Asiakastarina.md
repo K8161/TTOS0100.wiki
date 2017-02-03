@@ -1,0 +1,7 @@
+Opiskelija Leevi on suorittamassa opintoihinsa kuuluvaa työharjoittelua yrityksessä SuperSoftware. Opinnot ovat kyseistä työharjoittelua ja opinnäytetyötä vaille valmiit, joten Leevi menee puhumaan vastaavalle esimiehelle asiasta. Esimiehellä onkin sopiva projekti valmiina Leeviä varten, joka kuulostaa molempien mielestä hyvältä. Leevi vie asian eteenpäin koulutusvastaavalle, joka hyväksyy opinnäytetyöidean ja valitsee tälle kaksi ohjaajaa.
+
+Aikaa kuluu ja lopulta opinnäytetyö on saatu Leevin mielestä siihen vaiheeseen, että sen kehtaa palauttaa. Leevi lähettää opinnäytetyödokumentaation "Thesis Evaluation Tool" -palveluun (myöhemmin viitattu lyhenteellä TET), josta lähtee tieto automaattisesti koulutusvastaavalle. Koulutusvastaava tarkistaa työn ja hyväksyy sen, hyväksynnän myötä työ lähtee sähköpostitse ohjaajille, oppilaalle, vertaisarvioijalle sekä tilaajalle. Työn mukana tulee linkki TET:iin, jossa on arviointilomake. Arviointilomakkeessa on kirjoitettuna eri vaatimusmäärittelyjä, joista jokainen valitsee mikä kuvaa parhaiten arvioitavaa työtä.
+
+Lopulta jokainen on saanut työn arvioitua ja TET lähettää tästä ilmoituksen ohjaajille. Ohjaajat näkevät palvelun kautta jokaisen antaman arvion, sekä painotetun keskiarvon. Näiden arvioiden perusteella ohjaajat pitävät palaverin ja päättävät lopullisen arvosanan.
+
+Leevi saa opinnäytetyöstä arvosanan ja valmistuu onnellisena valmiina työelämään.
