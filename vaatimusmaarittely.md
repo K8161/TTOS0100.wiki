@@ -11,7 +11,7 @@
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
+* [Ominaisuudet](https://github.com/K8161/TTOS0100/wiki/Ominaisuudet)
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
