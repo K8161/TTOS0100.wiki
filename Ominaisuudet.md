@@ -1,0 +1,1 @@
+Tärkeimpiä ominaisuuksia.
