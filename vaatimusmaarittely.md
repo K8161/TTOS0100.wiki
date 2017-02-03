@@ -3,10 +3,10 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
+* [Asiakastarina](https://github.com/K8161/TTOS0100/wiki/Asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/K8161/TTOS0100/wiki/Sidosryhmat-(Stakeholders)-ja-profiilikuvaukset-(Profile-descriptions))
+* [Sidosryhmäkuva](https://github.com/K8161/TTOS0100/wiki/Sidosryhmakuva-(Stakeholder-map))
+* [Asiakaspolku](https://github.com/K8161/TTOS0100/wiki/Asiakaspolku-(Customer-journey-map))
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
