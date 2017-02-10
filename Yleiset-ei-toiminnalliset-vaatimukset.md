@@ -21,6 +21,7 @@
 | REQ00x | Palvelun täytyy pystyä varmentamaan koulun henkilökunnan ja opiskelijoiden henkilöllisyys olemassaolevista tietokannoista | Luotettavuus | Kuka vastaa | 
 | REQ00x | Palvelun täytyy toimia kaikissa yleisimmissä selaimissa | Luotettavuus | Kuka vastaa | 
 | REQ00x | Palvelun pitää tehdä varmuuskopiot kaikista tiedoista | Luotettavuus | Kuka vastaa | 
+| REQ00x | x| Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
@@ -45,5 +46,5 @@
 | REQ00x | Palvelussa pitää olla valittavissa suomen ja englannin kieli | Käytettävyys | Kuka vastaa | 
 | REQ00x | Palvelun pitää lähettää opinnäytetyö sähköpostitse arvioijille | Käytettävyys | Kuka vastaa | 
 | REQ00x | Palvelun pitää lähettää arvioijille linkki palveluun | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Sivuston ulkoasun täytyy olla soveltuva värisokeille | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
