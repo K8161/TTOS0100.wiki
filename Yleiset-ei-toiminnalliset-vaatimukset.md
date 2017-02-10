@@ -42,8 +42,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Palvelussa pitää olla valittavissa suomen ja englannin kieli | Käytettävyys | Kuka vastaa | 
+| REQ00x | Palvelun pitää lähettää opinnäytetyö sähköpostitse arvioijille | Käytettävyys | Kuka vastaa | 
+| REQ00x | Palvelun pitää lähettää arvioijille linkki palveluun | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
