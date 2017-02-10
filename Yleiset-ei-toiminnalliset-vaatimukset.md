@@ -31,8 +31,8 @@
 |:-:|:-:|:-:|:-:|
 | REQ00x | Palvelun tulee käyttää salattua https-yhteyttä | Tietoturva | Kuka vastaa | 
 | REQ00x | Palvelun kautta sähköposteihin lähetettävä opinnäytetyö täytyy lähettää salattuna | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Väliaikaiset tunnukset tarkoitettu vain opinnäytetyön tilaajille | Tietoturva | Kuka vastaa | 
+| REQ00x | Kenelläkään muulla ei valtuuksia muuttaa tietoja kuin ohjaajilla ja koulutusvastaavalla | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 
