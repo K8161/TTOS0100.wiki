@@ -10,7 +10,7 @@
 | REQ005 | Palvelun pitää antaa palaute arvioinnin loppuunsaattamisesta | Mikä osa-alue | Kuka vastaa | 
 | REQ006 | Ohjaajien pitää pystyä muokkaamaan osapuolien tietoja | Mikä osa-alue | Kuka vastaa | 
 | REQ007 | Ohjaajien pitää pystyä vaihtamaan ohjaajaa tai vertaisarvioijaa | Mikä osa-alue | Kuka vastaa | 
-| REQ008 | x | Mikä osa-alue | Kuka vastaa | 
+| REQ008 | Ohjaajien pitää pystyä luomaan palveluun väliaikaiset tunnukset koulun ulkopuolisille henkilöille | Mikä osa-alue | Kuka vastaa | 
 | REQ009 | x | Mikä osa-alue | Kuka vastaa | 
 | REQ010 | x | Mikä osa-alue | Kuka vastaa | 
 
