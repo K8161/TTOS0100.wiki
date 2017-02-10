@@ -19,8 +19,8 @@
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Palvelun täytyy pystyä varmentamaan koulun henkilökunnan ja opiskelijoiden henkilöllisyys olemassaolevista tietokannoista | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Palvelun täytyy toimia kaikissa yleisimmissä selaimissa | Luotettavuus | Kuka vastaa | 
+| REQ00x | Palvelun pitää tehdä varmuuskopiot kaikista tiedoista | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
