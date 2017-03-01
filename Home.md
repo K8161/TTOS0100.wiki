@@ -13,7 +13,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * K8161 / slack: jarko
-* Versionumero 0.1
+* Versionumero 0.5
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
