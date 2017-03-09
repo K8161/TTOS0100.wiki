@@ -59,6 +59,10 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 ## Asiakaspolku (Customer Journey)
 
 
+##Touchpoint
+
+![](https://imgur.com/b0fiTE7.png)
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
