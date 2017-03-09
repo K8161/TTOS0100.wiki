@@ -146,7 +146,12 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 ## Palvelu MockUp-prototyyppi
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+### Kuva prototyypistä
+
+
+![Prototyyppi](http://i.imgur.com/aZNmjk0.png)
+
+[MockUp Prototyyppi](https://www.fluidui.com/editor/live/preview/p_1Tkafalvlnt1mKM8mfVw7JINuJ7MZaTf.1487320024035)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
