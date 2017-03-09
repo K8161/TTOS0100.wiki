@@ -19,11 +19,11 @@
 
 ## Johdatus
 
-Tarkoituksena on työstää palvelu, jonka avulla korkeakoulujen opinnäytetöiden arviointiprosessi olisi helpompi kaikille osapuolille.
+Tällä hetkellä opinnäytetöiden arviointi on hidas ja vanhanaikainen prosessi, joka hoidetaan käytännössä paperisesti. Asiakkaan mielestä tässä ei ole mitään järkeä, että varsinkaan IT-alan oppilaitoksessa ei osata hyödyntää tietotekniikkaa tässä asiassa. Tarkoituksena on työstää palvelu, jonka avulla korkeakoulujen opinnäytetöiden arviointiprosessi olisi helpompi kaikille osapuolille.
 
 ### Palvelukuvaus
 
-
+Palvelun tavoitteena on toimia opinnäytetyön helppokäyttöisenä arviointipohjana, jossa jokainen arvioitsijaosapuoli voi käydä arvioimassa työn. Arviointien jälkeen opinnäytetyönohjaajien on nähtävä kaikki arvosanat, joiden perusteella päätetään lopullinen arvosana ohjaajien kesken. Palvelun pitää siis pystyä tunnistamaan eri käyttäjät, palveluun pitää voida lähettää tiedostoja, arvioida opinnäytetöitä ja ohjaajien pitää pystyä tarkastelemaan arviointeja.
 
 ### Vaatimusmäärittelytyön tilaaja
 
