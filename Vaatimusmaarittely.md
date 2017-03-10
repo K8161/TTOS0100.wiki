@@ -70,7 +70,7 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 ![](https://imgur.com/GL3yGXo.png)
 
-![Tarkempi kuvaus](Use-Case-1)
+![Use-Case-1](Use-Case-1)
 
 ### Use Case 2, opinnäytetyön arviointi
 
