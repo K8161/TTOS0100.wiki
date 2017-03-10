@@ -66,7 +66,17 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+### Use Case 1, opinnäytetyön lähetys
 
+![](https://imgur.com/GL3yGXo.png)
+
+![Tarkempi kuvaus](Use-Case-1)
+
+### Use Case 2, opinnäytetyön arviointi
+
+![](https://imgur.com/GL3yGXo.png)
+
+![Tarkempi kuvaus](Use-Case-2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
