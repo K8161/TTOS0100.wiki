@@ -18,24 +18,17 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
+* Käyttäjänä haluan, että voin valita kielen jota ymmärrän parhaiten
+* Ylläpitäjänä haluan, että käyttäjät voivat vaihtaa kielen, jotta osaavat käyttää palvelua
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Kielivaihtoehdot ovat jatkuvasti näkyvissä ylänurkassa
+* Kielivaihtoehdon voi vaihtaa milloin tahansa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Kielen valinnan täytyy pysyä voimassa, vaikka palvelussa siirrytään sivulta toiselle.
 
 ### Ominaisuuteen liittyvät rajaukset
 
