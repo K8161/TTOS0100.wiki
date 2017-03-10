@@ -70,13 +70,13 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 ![](https://imgur.com/GL3yGXo.png)
 
-![Tarkempi kuvaus](https://github.com/K8161/TTOS0100/wiki/Use-Case-1)
+[Tarkempi kuvaus](Use-Case-1)
 
 ### Use Case 2, opinnäytetyön arviointi
 
 ![](https://imgur.com/GL3yGXo.png)
 
-![Tarkempi kuvaus](Use-Case-2)
+[Tarkempi kuvaus](Use-Case-2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
