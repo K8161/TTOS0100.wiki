@@ -37,9 +37,9 @@ Lopputulos
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|:-:|
-| UREQ001 | Palveluun täytyy antaa kuittaus hyväksytystä arvioinnista | Luotettavuus |
-| UREQ002 | Palvelun täytyy varoittaa, mikäli arviointisivulta meinataan poistua saattamatta prosessia loppuun | Luotettavuus |
-| UREQ003 | Palveluun täytyy lähettää muistutuksia mikäli joku ei ole suorittanut arviota määräaikaan mennessä | Luotettavuus |
+| UREQ003 | Palveluun täytyy antaa kuittaus hyväksytystä arvioinnista | Luotettavuus |
+| UREQ004 | Palvelun täytyy varoittaa, mikäli arviointisivulta meinataan poistua saattamatta prosessia loppuun | Luotettavuus |
+| UREQ005 | Palveluun täytyy lähettää muistutuksia mikäli joku ei ole suorittanut arviota määräaikaan mennessä | Luotettavuus |
 
 ###Käyttötiheys
 
