@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](##Asiakastarina)
+* [Asiakastarina](Asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](Sidosryhmat-(Stakeholders)-ja-profiilikuvaukset-(Profile-descriptions))
 * [Sidosryhmäkuva](Sidosryhmakuva-(Stakeholder-map))
 * [Asiakaspolku](Asiakaspolku-(Customer-journey-map))
