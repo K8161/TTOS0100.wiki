@@ -1,46 +1,46 @@
+##Arviointiprosessi
+
 Laatija Jarko Miettinen.
 
-3.2.2017 / 0.0.1
-Prosessi Kuvataan mihin prosessiin käyttötapaus kuuluu.
-Esim. Asiakastietojen käsittelyprosessi.
+10.3.2017 / 0.1
+Arviointiprosessi ohjaajan näkökulmasta
 
-Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
+###Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
 
 rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
 rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
 rooli 3 esim. pääkäyttäjä Kaikki oikeudet
 
-Esitiedot/ehdot
+###Esitiedot/ehdot
 
-Koulutusvastaavan/ohjaajan/jonkun on täytynyt kirjata kaikkien osapuolien tiedot järjestelmään, jotta järjestelmä osaa lähettää tarvittaessa tietoja oikeille henkilöille. Kirjatut tiedot täytyy yhdistää oppilaaseen sekä tämän opinnäytetyöhön kun se lähetetään palveluun.
+Kaikkien osapuolten tiedot on kirjattu järjestelmään ja oppilas on lähettänyt palveluun hyväksytyn opinnäytetyön arviointia varten.
 
-Käyttötapauksen kuvaus
+###Käyttötapauksen kuvaus
 
-Tapaus 1 
-1. ohjaaja kirjaa järjestelmään kaikki opinnäytetyön osapuolet eli kaksi ohjaajaa, opinnäytetyön tekijän, vertaisarvioijan, työn tilaajan sekä koulutusvastaavan. Koulun henkilökunnan ja opiskelijoiden tiedot saadaan järjestelmästä yksilöllisillä tunnuksilla.
+Ohjaaja katsoo läpi koko opinnäytetyön, jonka jälkeen arvioi kyseisen työn palvelussa. Oman arvioinnin jälkeen ohjaaja jää odottelemaan muiden arviointeja. Määrittelemättömän ajan jälkeen ohjaaja saa ilmoituksen sähköpostitse, että kaikki osapuolet ovat suorittaneet arviot. Ohjaaja käy arvioinnit läpi toisen ohjaajan kanssa, ja näiden arviointien perusteella päätetään ohjaajien välisessä palaverissa lopullinen arvosana. Ohjaaja kirjaa lopullisen arvosanan palveluun, joka näkyy myös opinnäytetyön tekijälle.
 
-Lopputulos
-Kaikkien osapuolten tiedot ovat palvelussa ja odottavat opinnäytetyön palauttamista.
-
-Tapaus 2 Opiskelija lähettää opinnäytetyönsä palveluun, työ joko hyväksytään tai ei.
-Tapaus 3 Palvelu lähettää opinnäytetyön ja yksilöllisen arvostelulinkin jokaiselle arvioinnin osapuolelle.
-Tapaus 4 Jokainen osapuoli katsoo toivottavasti työn läpi ja tämän jälkeen kirjautuu palveluun saamansa linkin kautta. Palvelussa on tarkat vaatimusmäärittelyt jokaiseen arvosanaan, ja palvelusta valitaan parhaiten työtä kuvaava kohta.
-Tapaus 5 Arvioinnit ovat valmiit ja palvelusta lähtee tieto ohjaajille. Palvelusta näkyy kaikkien arviot ja painotettu keskiarvosana.
-
-Poikkeukset
+###Poikkeukset
 
 P1
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla. HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön.
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
+Joku osapuoli ei suorita omaa arviointiosuuttaan ja opiskelija pitäisi saada valmistumaan.
 
 P2
 
+Järjestelmä ei jostain syystä tallentanut arviota, vaikka käyttäjä niin luuleekin.
+
+###Lopputulos
+Opinnäytetyö on arvioitu ja opiskelijalle on saatu arvosana.
 Lopputulos
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä. Muut vaatimukset v1 Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi. Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek. v2
-v3
-Käyttötiheys Kuvataan, kuinka usein käyttötapausta suoritetaan..
+###Muut vaatimukset
 
-Esim. Muutoksia tehdään n.100/päivässä
+| Id | Vaatimuksen kuvaus | Kategoria |
+|:-:|:-:|:-:|:-:|
+| UREQ001 | Palveluun täytyy antaa kuittaus hyväksytystä arvioinnista | Luotettavuus |
+| UREQ002 | Palvelun täytyy varoittaa, mikäli arviointisivulta meinataan poistua saattamatta prosessia loppuun | Luotettavuus |
+| UREQ003 | Palveluun täytyy lähettää muistutuksia mikäli joku ei ole suorittanut arviota määräaikaan mennessä | Luotettavuus |
+
+###Käyttötiheys
+
+Arviointeja ruuhka-aikoina n. 500 viikossa
