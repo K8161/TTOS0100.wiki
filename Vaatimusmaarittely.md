@@ -58,6 +58,7 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 ## Asiakaspolku (Customer Journey)
 
+![](https://imgur.com/1iCIB57.png)
 
 ##Touchpoint
 
