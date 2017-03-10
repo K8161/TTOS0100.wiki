@@ -64,20 +64,6 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 ![](https://imgur.com/b0fiTE7.png)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
@@ -87,54 +73,50 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Käyttäjän pitää pystyä kirjautumaan palveluun optiman tunnuksilla, mikäli sellaiset on | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Käyttäjän pitää pystyä lähettämään tiedostoja palveluun | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Opinnäytetyö pitää pystyä arvioimaan palvelussa | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Palvelun pitää antaa palaute tiedoston lähettämisen onnistumisesta | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Palvelun pitää antaa palaute arvioinnin loppuunsaattamisesta | Mikä osa-alue | Kuka vastaa | 
-| REQ006 | Ohjaajien pitää pystyä muokkaamaan osapuolien tietoja | Mikä osa-alue | Kuka vastaa | 
-| REQ007 | Ohjaajien pitää pystyä vaihtamaan ohjaajaa tai vertaisarvioijaa | Mikä osa-alue | Kuka vastaa | 
-| REQ008 | Ohjaajien pitää pystyä luomaan palveluun väliaikaiset tunnukset koulun ulkopuolisille henkilöille | Mikä osa-alue | Kuka vastaa | 
-| REQ009 | Arvioinnin pitää tapahtua valmiiksi kirjoitetuista vaatimuksista valitsemalla sopiva vaihtoehto | Mikä osa-alue | Kuka vastaa | 
-| REQ010 | x | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Käyttäjän pitää pystyä kirjautumaan palveluun optiman tunnuksilla, mikäli sellaiset on | Mikä osa-alue |
+| REQ002 | Käyttäjän pitää pystyä lähettämään tiedostoja palveluun | Mikä osa-alue |
+| REQ003 | Opinnäytetyö pitää pystyä arvioimaan palvelussa | Mikä osa-alue |
+| REQ004 | Palvelun pitää antaa palaute tiedoston lähettämisen onnistumisesta | Mikä osa-alue | 
+| REQ005 | Palvelun pitää antaa palaute arvioinnin loppuunsaattamisesta | Mikä osa-alue |
+| REQ006 | Ohjaajien pitää pystyä muokkaamaan osapuolien tietoja | Mikä osa-alue |
+| REQ007 | Ohjaajien pitää pystyä vaihtamaan ohjaajaa tai vertaisarvioijaa | Mikä osa-alue | 
+| REQ008 | Ohjaajien pitää pystyä luomaan palveluun väliaikaiset tunnukset koulun ulkopuolisille henkilöille | Mikä osa-alue |
+| REQ009 | Arvioinnin pitää tapahtua valmiiksi kirjoitetuista vaatimuksista valitsemalla sopiva vaihtoehto | Mikä osa-alue |
+| REQ010 | Opinnäytetöitä pitää pystyä poistamaan järjestelmästä | Mikä osa-alue | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
 
-### Suorituskyky? (Performance)
+### Suorituskyky (Performance)
 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Palveluun kirjautuminen ei saa kestää yli viittä sekuntia | Suorituskyky | Kuka vastaa | 
-| REQ00x | Palvelun pitää kestää vähintään tuhannen käyttäjän yhtäaikainen käyttö | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ011 | Palveluun kirjautuminen ei saa kestää yli viittä sekuntia | Suorituskyky |
+| REQ012 | Palvelun pitää kestää vähintään tuhannen käyttäjän yhtäaikainen käyttö | Suorituskyky |
 
-### Luotettavuus?
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Palvelun täytyy pystyä varmentamaan koulun henkilökunnan ja opiskelijoiden henkilöllisyys olemassaolevista tietokannoista | Luotettavuus | Kuka vastaa | 
-| REQ00x | Palvelun täytyy toimia kaikissa yleisimmissä selaimissa | Luotettavuus | Kuka vastaa | 
-| REQ00x | Palvelun pitää tehdä varmuuskopiot kaikista tiedoista | Luotettavuus | Kuka vastaa | 
-| REQ00x | x| Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
+### Luotettavuus
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Palvelun tulee käyttää salattua https-yhteyttä | Tietoturva | Kuka vastaa | 
-| REQ00x | Palvelun kautta sähköposteihin lähetettävä opinnäytetyö täytyy lähettää salattuna | Tietoturva | Kuka vastaa | 
-| REQ00x | Väliaikaiset tunnukset tarkoitettu vain opinnäytetyön tilaajille | Tietoturva | Kuka vastaa | 
-| REQ00x | Kenelläkään muulla ei valtuuksia muuttaa tietoja kuin ohjaajilla ja koulutusvastaavalla | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ013 | Palvelun täytyy pystyä varmentamaan koulun henkilökunnan ja opiskelijoiden henkilöllisyys olemassaolevista tietokannoista | Luotettavuus |
+| REQ014 | Palvelun täytyy toimia kaikissa yleisimmissä selaimissa | Luotettavuus |
+| REQ015 | Palvelun pitää tehdä varmuuskopiot kaikista tiedoista | Luotettavuus |
+
+
+### Tietoturva
+
+
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| REQ016 | Palvelun tulee käyttää salattua https-yhteyttä | Tietoturva |
+| REQ017 | Palvelun kautta sähköposteihin lähetettävä opinnäytetyö täytyy lähettää salattuna | Tietoturva |
+| REQ018 | Väliaikaiset tunnukset tarkoitettu vain opinnäytetyön tilaajille | Tietoturva |
+| REQ019 | Kenelläkään muulla ei valtuuksia muuttaa tietoja kuin ohjaajilla ja koulutusvastaavalla | Tietoturva | 
 
 
 ### Käytettävyys
@@ -142,11 +124,10 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Palvelussa pitää olla valittavissa suomen ja englannin kieli | Käytettävyys | Kuka vastaa | 
-| REQ00x | Palvelun pitää lähettää opinnäytetyö sähköpostitse arvioijille | Käytettävyys | Kuka vastaa | 
-| REQ00x | Palvelun pitää lähettää arvioijille linkki palveluun | Käytettävyys | Kuka vastaa | 
-| REQ00x | Sivuston ulkoasun täytyy olla soveltuva värisokeille | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ020 | Palvelussa pitää olla valittavissa suomen ja englannin kieli | Käytettävyys |
+| REQ021 | Palvelun pitää lähettää opinnäytetyö sähköpostitse arvioijille | Käytettävyys | 
+| REQ022 | Palvelun pitää lähettää arvioijille linkki palveluun | Käytettävyys |
+| REQ023 | Sivuston ulkoasun täytyy olla soveltuva värisokeille | Käytettävyys | 
 
 
 ## Palvelu MockUp-prototyyppi
