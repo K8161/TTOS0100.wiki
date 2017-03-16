@@ -17,22 +17,22 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Opiskelija Leevi haluaa lähettää opinnäytetyönsä palveluun kotoaan heti, kun se on hänen mielestään valmis. Leevin mielestä on turhaa ja vanhanaikaista toimittaa kaikille erikseen omat versiot.
+* Opiskelija Leevi haluaa lähettää opinnäytetyönsä palveluun kotoaan heti, kun se on hänen mielestään valmis. Leevin mielestä on turhaa ja vanhanaikaista toimittaa kaikille erikseen omat versiot
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Tiedosto voidaan lähettää "drag&drop"-menetelmällä.
-* Tiedoston lähettäjä voi poistaa tiedoston ja/tai vaihtaa sen toiseen.
+* Tiedosto voidaan lähettää "drag&drop"-menetelmällä
+* Tiedoston lähettäjä voi poistaa tiedoston ja/tai vaihtaa sen toiseen
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Tiedoston onnistuneesta lähettämisestä täytyy saada ilmoitus.
-* Tiedosto täytyy kulkea palveluun salattuna.
+* Tiedoston onnistuneesta lähettämisestä täytyy saada ilmoitus
+* Tiedosto täytyy kulkea palveluun salattuna
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Ilmoitusviestin on noudatettava standardia TTOS0100.
-* Lähetettävän tiedoston koko ei saa ylittää 500MB.
+* Ilmoitusviestin on noudatettava standardia TTOS0100
+* Lähetettävän tiedoston koko ei saa ylittää 500MB
 
 
 ### Testauksessa huomioitavaa:
