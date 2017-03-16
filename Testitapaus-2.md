@@ -14,7 +14,7 @@ Palveluun yritetään lähettää liian suurta tiedostoa.
 
 ### Lähde testille
 
-* Tiedostojen lähetys ominaisuus
+* * [Tiedostojen lähetys](Tiedostojen-lähetys) ominaisuus
 * Vaatimus REQ025
 
 ### Alkutilanne (Pre-state): 
