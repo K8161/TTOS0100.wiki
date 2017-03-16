@@ -1,6 +1,6 @@
 # Sidosryhmä 1, opiskelijat
 
-##Opiskelijaprofiili 1
+## Opiskelijaprofiili 1
 
 
 
@@ -18,7 +18,7 @@
 Harrastanut tietokoneiden kanssa käytännössä koko ikänsä, joten osaa käyttää monenlaisia ohjelmia ja oppii uusia nopeasti. Kotoa löytyy useampi tehokas tietokone.
 
 
-##Opiskelijaprofiili 2
+## Opiskelijaprofiili 2
 
 
 
@@ -38,7 +38,7 @@ Osaa käyttää tietokoneita jonkin verran. Ei pidä ohjeiden lukemisesta ja tur
 
 # Sidosryhmä 2, oppilaitoksen henkilökunta
 
-##Henkilökuntaprofiili 1
+## Henkilökuntaprofiili 1
 
 
 
@@ -56,7 +56,7 @@ Osaa käyttää tietokoneita jonkin verran. Ei pidä ohjeiden lukemisesta ja tur
 Tietokonetta opetteli käyttämään vasta pakon edessä, eikä peruskäyttöä hankalammat asiat luonnistu.
 
 
-##Henkilökuntaprofiili 2
+## Henkilökuntaprofiili 2
 
 
 
@@ -75,7 +75,7 @@ Omistaa paljon erilaisia laitteita ja on innokas opettelemaan uusia asioita.
 
 # Sidosryhmä 3, tilaaja
 
-##Tilaajaprofiili1
+## Tilaajaprofiili1
 
 
 
@@ -93,7 +93,7 @@ Omistaa paljon erilaisia laitteita ja on innokas opettelemaan uusia asioita.
 Käyttää työssään päivittäin paljon tietokoneita ja erilaisia laitteita ja järjestelmiä
 
 
-##Tilaajaprofiili2
+## Tilaajaprofiili2
 
 
 
@@ -112,7 +112,7 @@ Osaa käyttää tietokoneita ja laitteita jonkin verran, mutta yleensä ei jaksa
 
 # Sidosryhmä 4, Uhka
 
-##Tunkeutujaprofiili1
+## Tunkeutujaprofiili1
 
 
 
