@@ -22,18 +22,18 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Tiedosto voidaan lähettää "drag&drop"-menetelmällä.
-* Tiedoston lähettäjä voi poistaa tiedoston ja/tai vaihtaa sen toiseen.
+* Arviointi tapahtuu valitsemalla valmiista arviointivaihtoehdoista
+* Arviointi pitää voida tallentaa myös keskeneräisenä.
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 
-* Tiedoston onnistuneesta lähettämisestä täytyy saada ilmoitus.
-* Tiedosto täytyy kulkea palveluun salattuna.
+* Palvelun täytyy ilmoittaa, mikäli arvostelu meinataan jättää kesken tallentamatta.
+* Palvelun täytyy antaa kuittaus onnistuneesta arvioinnista.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Ilmoitusviestin on noudatettava standardia TTOS0100.
-* Lähetettävän tiedoston koko ei saa ylittää 500MB.
+* Palvelun täytyy tallentaa arvio keskeneräisenä ja kirjata käyttäjä ulos mikäli mitään ei tapahdu 15 minuuttiin.
+* Ohjaajat eivät saa nähdä muiden keskeneräisiä arviointeja
 
 
 ### Testauksessa huomioitavaa:
