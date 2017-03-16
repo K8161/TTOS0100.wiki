@@ -24,12 +24,12 @@ Tiedoston lähettäminen raahaamalla se kansiosta lähetyskentän päälle ja pu
 ### Testiaskeleet (Test Steps)
 
 
-Askel ja odotettu tulos
-
- 1. Raahataan tiedosto "pudota tiedosto tähän" alueelle
- 2. Nostetaan sormi hiiren painikkeelta ja pudotetaan tiedosto
- 3. Odotetaan hetki (max 60 sek) ja annetaan palvelun miettiä
- 4. Palvelu antaa kuittauksen onnistuneesta tiedoston lähetyksestä
+| Askel | Toiminto  | Tulos  |
+|:-: | :-:|:-:|
+| 1. | Raahataan tiedosto "pudota tiedosto tähän" alueelle | Tiedosto on pudotettavalla alueella |
+| 2. | Nostetaan sormi hiiren painikkeelta ja pudotetaan tiedosto | Tiedostoa ruvetaan siirtämään palveluun |
+| 3. | Odotetaan hetki (max 60 sek) ja annetaan palvelun miettiä | Tiedosto siirtyy palveluun |
+| 4. | Palvelu antaa kuittauksen onnistuneesta tiedoston lähetyksestä | Tiedosto on palvelussa |
  
 ### Huomioitava testin aikana
 
