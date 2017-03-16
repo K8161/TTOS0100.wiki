@@ -14,7 +14,7 @@ Arvostellaan opinnäytetyö palvelussa.
 
 ### Lähde testille
 
-* [Arviointi](Arviointi) ominaisuus
+* [Arviointi](Arviointi) -ominaisuus
 * [Use Case 2](Use-Case-2)
 * Vaatimus REQ003
 
