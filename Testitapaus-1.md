@@ -15,7 +15,7 @@ Tiedoston lähettäminen raahaamalla se kansiosta lähetyskentän päälle ja pu
 ### Lähde testille
 
 * Tiedostojen lähetys ominaisuus
-* Vaatimus REQ011
+* Vaatimus REQ024
 
 ### Alkutilanne (Pre-state): 
 
