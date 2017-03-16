@@ -81,8 +81,8 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
 | REQ001 | Käyttäjän pitää pystyä kirjautumaan palveluun optiman tunnuksilla, mikäli sellaiset on | Mikä osa-alue |
 | REQ002 | Käyttäjän pitää pystyä lähettämään tiedostoja palveluun | Mikä osa-alue |
 | REQ003 | Opinnäytetyö pitää pystyä arvioimaan palvelussa | Mikä osa-alue |
@@ -93,6 +93,7 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 | REQ008 | Ohjaajien pitää pystyä luomaan palveluun väliaikaiset tunnukset koulun ulkopuolisille henkilöille | Mikä osa-alue |
 | REQ009 | Arvioinnin pitää tapahtua valmiiksi kirjoitetuista vaatimuksista valitsemalla sopiva vaihtoehto | Mikä osa-alue |
 | REQ010 | Opinnäytetöitä pitää pystyä poistamaan järjestelmästä | Mikä osa-alue | 
+| REQ011 | Palveluun täytyy pystyä lähettämään tiedostoja "drag&drop"-menetelmällä | Mikä osa-alue |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
