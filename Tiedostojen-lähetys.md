@@ -39,7 +39,7 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Testitapaus-1)  | [Use Case 1](Use-Case-1), vaatimukset REQ002, REQ004 ja REQ011 |  |
+| [Testitapaus 1](Testitapaus-1)  | [Use Case 1](Use-Case-1), vaatimus REQ011 |  |
 
 
 ### Status/Aikataulu/Roadmap
