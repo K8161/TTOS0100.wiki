@@ -17,8 +17,8 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että voin lähettää opinnäytetyön palveluun arvioitavaksi.
-* Ylläpitäjänä haluan, että käyttäjät voivat lähettää tiedostoja, jotta arviointi olisi aiempaa helpompaa.
+* Opettaja Mauri haluaa hoitaa arvioinnit palvelussa, jotta hänen ei tarvitse selata läpi ja täytellä kymmeniä papereita saadakseen saman tuloksen.
+*
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
