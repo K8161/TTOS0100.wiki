@@ -81,8 +81,8 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
 | REQ001 | Käyttäjän pitää pystyä kirjautumaan palveluun optiman tunnuksilla, mikäli sellaiset on | Mikä osa-alue |
 | REQ002 | Käyttäjän pitää pystyä lähettämään tiedostoja palveluun | Mikä osa-alue |
 | REQ003 | Opinnäytetyö pitää pystyä arvioimaan palvelussa | Mikä osa-alue |
