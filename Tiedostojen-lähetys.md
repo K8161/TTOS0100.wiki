@@ -39,7 +39,7 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Testitapaus-1)  | Use-Case-1  |  |
+| [Testitapaus 1](Testitapaus-1)  | Use-Case-1 |  |
 
 
 ### Status/Aikataulu/Roadmap
