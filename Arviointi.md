@@ -17,22 +17,22 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Opettaja Mauri haluaa hoitaa arvioinnit palvelussa, jotta hänen ei tarvitse selata läpi ja täytellä kymmeniä papereita saadakseen saman tuloksen.
-* Tilaaja Liisa haluaa tehdä arvioinnin nopeasti palvelun kautta, sillä hänellä ei ole aikaa odotella paperista arviointilomaketta ja lähettää sitä takaisin.
+* Opettaja Mauri haluaa hoitaa arvioinnit palvelussa, jotta hänen ei tarvitse selata läpi ja täytellä kymmeniä papereita saadakseen saman tuloksen
+* Tilaaja Liisa haluaa tehdä arvioinnin nopeasti palvelun kautta, sillä hänellä ei ole aikaa odotella paperista arviointilomaketta ja lähettää sitä takaisin
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Arviointi tapahtuu valitsemalla valmiista arviointivaihtoehdoista
-* Arviointi pitää voida tallentaa myös keskeneräisenä.
+* Arviointi pitää voida tallentaa myös keskeneräisenä
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 
-* Palvelun täytyy ilmoittaa, mikäli arvostelu meinataan jättää kesken tallentamatta.
-* Palvelun täytyy antaa kuittaus onnistuneesta arvioinnista.
+* Palvelun täytyy ilmoittaa, mikäli arvostelu meinataan jättää kesken tallentamatta
+* Palvelun täytyy antaa kuittaus onnistuneesta arvioinnista
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Palvelun täytyy tallentaa arvio keskeneräisenä ja kirjata käyttäjä ulos mikäli mitään ei tapahdu 15 minuuttiin.
+* Palvelun täytyy tallentaa arvio keskeneräisenä ja kirjata käyttäjä ulos mikäli mitään ei tapahdu 15 minuuttiin
 * Ohjaajat eivät saa nähdä muiden keskeneräisiä arviointeja
 
 
