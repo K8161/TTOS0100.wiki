@@ -14,7 +14,7 @@ Tiedoston lähettäminen raahaamalla se kansiosta lähetyskentän päälle ja pu
 
 ### Lähde testille
 
-* Tiedostojen lähetys ominaisuus
+* [Tiedostojen lähetys](Tiedostojen-lähetys) -ominaisuus
 * Vaatimus REQ024
 
 ### Alkutilanne (Pre-state): 
