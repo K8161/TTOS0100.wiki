@@ -33,7 +33,7 @@ Askel ja odotettu tulos
  
 ### Huomioitava testin aikana
 
-* Lähetettävän tiedoston koko tulisi olla rajoitettuna 500MB, tätä isompia tiedostoja palvelun ei tulisi hyväksyä
+* Ei erityistä huomioitavaa
 
 ### Testin lopputilanne (End-State)
 
