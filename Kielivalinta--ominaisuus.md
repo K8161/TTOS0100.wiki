@@ -28,7 +28,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Kielen valinnan täytyy pysyä voimassa, vaikka palvelussa siirrytään sivulta toiselle.
+* Kielen valinnan täytyy pysyä voimassa, vaikka palvelussa siirrytään sivulta toiselle
 
 ### Ominaisuuteen liittyvät rajaukset
 
