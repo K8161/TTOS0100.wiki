@@ -17,8 +17,7 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Opettaja Mauri haluaa hoitaa arvioinnit palvelussa, jotta hänen ei tarvitse selata läpi ja täytellä kymmeniä papereita saadakseen saman tuloksen.
-*
+* Opiskelija Leevi haluaa lähettää opinnäytetyönsä palveluun kotoaan heti, kun se on hänen mielestään valmis. Leevin mielestä on turhaa ja vanhanaikaista toimittaa kaikille erikseen omat versiot.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
