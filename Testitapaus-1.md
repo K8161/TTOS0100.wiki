@@ -15,7 +15,7 @@ Tiedoston lähettäminen raahaamalla se kansiosta lähetyskentän päälle ja pu
 ### Lähde testille
 
 * Tiedostojen lähetys ominaisuus
-* Vaatimukset REQ002, REQ004 ja REQ011
+* Vaatimus REQ011
 
 ### Alkutilanne (Pre-state): 
 
