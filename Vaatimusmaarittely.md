@@ -134,7 +134,7 @@ Sidosryhmäkuvassa on kuvattu neljä eri sidosryhmää. Ensimmäinen on opiskeli
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ020 | Palvelussa pitää olla valittavissa suomen ja englannin kieli | Käytettävyys |
+| REQ020 | Palvelussa pitää olla valittavissa suomen, englannin ja ruotsin kieli | Käytettävyys |
 | REQ021 | Palvelun pitää lähettää opinnäytetyö sähköpostitse arvioijille | Käytettävyys | 
 | REQ022 | Palvelun pitää lähettää arvioijille linkki palveluun | Käytettävyys |
 | REQ023 | Sivuston ulkoasun täytyy olla soveltuva värisokeille | Käytettävyys | 
