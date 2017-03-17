@@ -41,6 +41,7 @@ Tätä käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 3](Testitapaus-3)  | [Use Case 2](Use-Case-2) |  |
+| [Testitapaus 5](Testitapaus-5)  | [Use Case 2](Use-Case-2) |  |
 
 ### Status/Aikataulu/Roadmap
 
