@@ -35,7 +35,7 @@ Vaihdetaan kieltä opinnäytetyö palvelussa.
 | 5. | Lähetetään testi.pdf palveluun | Kielen pitäisi pysyä samana |
 | 6. | Vaihdetaan kieli suomeksi | Kieli vaihtuu suomeksi |
 | 7. | Siirrytään arviointiosioon | Kielen pitäisi pysyä samana |
-| 7. | Arvioidaan testi.pdf | Kielen pitäisi pysyä samana |
+| 8. | Arvioidaan testi.pdf | Kielen pitäisi pysyä samana |
  
 ### Huomioitava testin aikana
 
