@@ -35,7 +35,7 @@ Opinnäytetyö on palvelussa valmiina arviointia varten.
 ### Muut vaatimukset
 
 | Id | Vaatimuksen kuvaus | Kategoria |
-| :-: | :-: | :-: | :-: |
+| :-: | :-: | :-: |
 | UREQ001 | Palveluun täytyy antaa kuittaus opinnäytetyön vastaanotosta | Luotettavuus |
 | UREQ002 | Palvelun täytyy varoittaa, mikäli opinnäytetyö meinataan lähettää vaikka arvioitsijaosapuolten tiedot ovat puutteelliset. | Luotettavuus |
 
