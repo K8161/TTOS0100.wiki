@@ -14,7 +14,7 @@ Jätetään työn arviointi kesken ja testataan tallentuuko arviointi keskenerä
 
 ### Lähde testille
 
-* [Arvostelu](Arvostelu) -ominaisuus
+* [Arviointi](Arviointi) -ominaisuus
 * [Use Case 2](Use-Case-2)
 * Vaatimus REQ003
 
